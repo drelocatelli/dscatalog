@@ -1,0 +1,5 @@
+br\com\andressalocatelli\aula\resource\CategoryResource.class
+br\com\andressalocatelli\aula\entities\Category.class
+br\com\andressalocatelli\aula\AulaApplication.class
+br\com\andressalocatelli\aula\services\CategoryService.class
+br\com\andressalocatelli\aula\repositories\CategoryRepository.class
